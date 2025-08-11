@@ -15,7 +15,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class RedBusAutomationAssignmentFinalSolution {
 
-	public static void main(String[] args) throws InterruptedException {
+	public static void main(String[] args) {
 
 		ChromeOptions chromeoptions = new ChromeOptions();
 		chromeoptions.addArguments("--start-maximized");
